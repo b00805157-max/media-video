@@ -43,7 +43,7 @@
    ]
   }
  ],
- "status": "注意力评审两轮：6.2→7.1，未达8分，按SOP标红交人工；v7已应用第二轮全部必须改项",
+ "status": "v10 已应用深度评审第二轮全部必须改项和4条建议；按SOP两轮已满，交人工",
  "publish_gates_open": [
   "F3",
   "F7",
@@ -64,6 +64,24 @@
    "content": 6.67,
    "worst_second": "~30s '一个点'来路不明",
    "must_fix_applied_in_v7": 8
+  }
+ ],
+ "depth_rounds": [
+  {
+   "round": 1,
+   "version": "v8",
+   "total": 5.9,
+   "depth": 5
+  },
+  {
+   "round": 2,
+   "version": "v9",
+   "total": 6.7,
+   "attention": 7.2,
+   "content": 6.67,
+   "depth": 6,
+   "must_fix_applied_in_v10": 5,
+   "critic_verdict": "四处改完可以发；深度可到7"
   }
  ]
 }
