@@ -1,10 +1,104 @@
-{"episode":"EP001-naicha","facts":[
- {"id":"F1","claim":"蜜雪集团收入主要来自向加盟商出售门店物料（食材、包材）和设备","source":"https://www.hkexnews.hk/listedco/listconews/sehk/2025/0221/2025022100010_c.pdf","status":"verified","type":"招股书"},
- {"id":"F2","claim":"2021年食材、包材、设备设施分别约占主营收入70%、17%、6.7%（合计九成以上）","source":"https://news.pedaily.cn/202209/501221.shtml","status":"secondary","note":"媒体转引招股书，发布前核原文"},
- {"id":"F3","claim":"全国新茶饮门店超40万家；窄门餐眼：近一年闭店近15万家，日均超411家","source":"https://www.36kr.com/p/3443313440840066","status":"secondary","note":"统计时段需在画面标注"},
- {"id":"F4","claim":"2026年1月1日起霸王茶姬转为GMV分成：扣10%固定折扣、17%品牌综合服务费，73%归门店","source":"https://www.36kr.com/p/3879751514271744","status":"secondary","note":"媒体报道口径"},
- {"id":"F5","claim":"创始人2024年称2023年平均回本约5.5个月","source":"https://www.36kr.com/p/3879751514271744","status":"founder_claim","note":"口播写'创始人公开说过'"},
- {"id":"F6","claim":"媒体采访加盟商普遍口径：回本18-24个月，核心商圈超28个月","source":"https://www.36kr.com/p/3879751514271744","status":"interview","note":"口播写'媒体采访加盟商'"},
- {"id":"F7","claim":"截至2026年6月底加盟店6799→6756，直营店239→883","source":"https://www.huxiu.com/article/4861540.html","status":"secondary","note":"据报道引财报，发布前核财报"},
- {"id":"F8","claim":"2026年第三季度全球同店GMV同比+1.9%，2024年三季度以来首次转正","source":"https://finance.eastmoney.com/a/202612013943844721.html","status":"verified"}
-]}
+{
+ "episode": "EP001-naicha",
+ "version": 3,
+ "facts": [
+  {
+   "id": "F1",
+   "claim": "蜜雪集团2024年商品和设备销售收入242.09亿元，占总收入248.29亿元约97.5%；加盟和相关服务约2.5%",
+   "sources": [
+    "https://www.itiger.com/news/2522381905",
+    "https://m.winshang.com/news732112.html"
+   ],
+   "status": "secondary",
+   "todo": "发布前核港交所2024年度业绩公告原文"
+  },
+  {
+   "id": "F2",
+   "claim": "全国新茶饮门店超40万家；窄门餐眼：近一年闭店近15万家",
+   "sources": [
+    "https://www.36kr.com/p/3443313440840066",
+    "https://www.tmtpost.com/7837455.html"
+   ],
+   "status": "third_party",
+   "note": "画面标注统计口径与时段",
+   "todo": "补窄门餐眼统计截止时段"
+  },
+  {
+   "id": "F3",
+   "claim": "2026年1月起改为按营业额收17%品牌综合服务费等（报道称最好情况73%归门店）；据加盟商透露8月被叫停、调回按实收约3%扣点；加盟商测算两种口径对实收率影响约1个百分点",
+   "sources": [
+    "https://www.huxiu.com/article/4847553.html",
+    "https://m.21jingji.com/article/20261203/herald/0c974d1ca27b1fc4c9158be1787937a5.html",
+    "https://www.huxiu.com/article/4898151.html"
+   ],
+   "status": "media_franchisee",
+   "note": "公司未官方确认叫停；口播写'有加盟商说'"
+  },
+  {
+   "id": "F4",
+   "claim": "有华东加盟商反映调整后实收率仅上涨一两个百分点",
+   "sources": [
+    "https://www.huxiu.com/article/4847553.html"
+   ],
+   "status": "single_franchisee",
+   "note": "口播写'有加盟商算过'"
+  },
+  {
+   "id": "F5",
+   "claim": "创始人2024年称2023年平均回本约5.5个月",
+   "sources": [
+    "https://www.36kr.com/p/3879751514271744"
+   ],
+   "status": "founder_claim",
+   "note": "口播：创始人2024年公开说过，2023年平均5.5个月"
+  },
+  {
+   "id": "F6",
+   "claim": "媒体采访加盟商普遍口径：回本18-24个月",
+   "sources": [
+    "https://www.36kr.com/p/3879751514271744"
+   ],
+   "status": "media_interview"
+  },
+  {
+   "id": "F7",
+   "claim": "直营店239(2025-06)→883(2026-06)，其中海外75→259，国内约164→624；加盟店6799→6756",
+   "sources": [
+    "https://finviz.com/news/386551/chagee-announces-second-quarter-2026-unaudited-financial-results",
+    "https://www.itiger.com/news/1182180993"
+   ],
+   "status": "filing+secondary",
+   "todo": "国内/海外拆分发布前核财报表格；'开了四百多家'为净增，不区分新开与加盟转直营——口播用'多了/涨到'不用'新开'"
+  },
+  {
+   "id": "F8",
+   "claim": "2026年第三季度大中华区同店GMV同比+2.1%，全球+1.9%，2024年三季度以来首次转正",
+   "sources": [
+    "https://finance.eastmoney.com/a/202612013943844721.html",
+    "https://www.itiger.com/news/1107805994"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "F9",
+   "claim": "2026-11-30起尹登峰任全球CEO，张俊杰卸任全球CEO、留任董事长",
+   "sources": [
+    "https://stock.10jqka.com.cn/20261130/c682378333.shtml",
+    "https://m.huxiu.com/article/4909939.html"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "F10",
+   "claim": "蜜雪冰城门店数突破4万家",
+   "sources": [
+    "https://www.36kr.com/p/3443313440840066"
+   ],
+   "status": "secondary"
+  }
+ ],
+ "removed": [
+  "2021年食材/包材/设备占比（被2024年报数据替代）",
+  "'利润腰斩'（不准确）"
+ ]
+}

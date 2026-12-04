@@ -1,0 +1,10 @@
+{"episode":"EP001-naicha","version":2,"facts":[
+ {"id":"F1","claim":"蜜雪集团2024年商品和设备销售收入242.09亿元，占总收入248.29亿元约97.5%；加盟和相关服务约2.5%","sources":["https://www.itiger.com/news/2522381905","https://m.winshang.com/news732112.html"],"status":"secondary","todo":"发布前核港交所2024年度业绩公告原文"},
+ {"id":"F2","claim":"全国新茶饮门店超40万家；窄门餐眼：近一年闭店近15万家","sources":["https://www.36kr.com/p/3443313440840066","https://www.tmtpost.com/7837455.html"],"status":"third_party","note":"画面标注统计口径与时段"},
+ {"id":"F3","claim":"2026-01-01起霸王茶姬改为GMV分成：扣10%折扣、17%品牌综合服务费，73%归门店；原料采购成本下调20%-40%，固定管理费、配送费取消","sources":["https://www.huxiu.com/article/4847553.html","https://www.36kr.com/p/3879751514271744"],"status":"media","note":"10%在部分报道中表述为折扣上限"},
+ {"id":"F4","claim":"有华东加盟商反映调整后实收率仅上涨一两个百分点","sources":["https://www.huxiu.com/article/4847553.html"],"status":"single_franchisee","note":"口播写'有加盟商算过'"},
+ {"id":"F5","claim":"创始人2024年称2023年平均回本约5.5个月","sources":["https://www.36kr.com/p/3879751514271744"],"status":"founder_claim"},
+ {"id":"F6","claim":"媒体采访加盟商普遍口径：回本18-24个月","sources":["https://www.36kr.com/p/3879751514271744"],"status":"media_interview"},
+ {"id":"F7","claim":"截至2025-06-30加盟店6799、直营239；截至2026-06-30加盟店6756、直营883","sources":["https://finviz.com/news/386551/chagee-announces-second-quarter-2026-unaudited-financial-results","https://chagee.gcs-web.com/node/7456/pdf"],"status":"verified_filing"},
+ {"id":"F8","claim":"2026年第三季度大中华区同店GMV同比+2.1%，全球+1.9%，2024年三季度以来首次转正","sources":["https://finance.eastmoney.com/a/202612013943844721.html","https://www.itiger.com/news/1107805994"],"status":"verified"}
+],"removed":["2021年食材/包材/设备占比（被2024年报数据替代）","'利润腰斩'（不准确）"]}
