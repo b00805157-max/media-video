@@ -1,0 +1,5 @@
+# intermediate render files
+episodes/*/build/*
+!episodes/*/build/timing.json
+!episodes/*/build/qc/
+__pycache__/

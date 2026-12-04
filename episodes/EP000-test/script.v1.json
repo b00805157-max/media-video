@@ -1,0 +1,13 @@
+{
+  "lines": [
+    {"id": "L1", "segment": "hook", "text": "同样是一颗螺丝，为什么卡地亚卖了五十多年？", "fact_ids": ["F1"]},
+    {"id": "L2", "segment": "layer1", "text": "1969年，设计师阿尔多·奇普罗，在纽约设计了这只手镯。", "fact_ids": ["F1"]},
+    {"id": "L3", "segment": "layer1", "text": "戴上它，要用一把专门的螺丝刀。摘下来，也一样。", "fact_ids": ["F2"]},
+    {"id": "L4", "segment": "layer2", "text": "他想做一个半永久的爱情信物。想摘下来，得费点功夫。", "fact_ids": ["F3"]},
+    {"id": "L5", "segment": "drop", "text": "但它真正厉害的地方是：那颗螺丝，就是它的logo。", "fact_ids": []},
+    {"id": "L6", "segment": "layer3", "text": "不用印一个字，隔着一张桌子，你就能认出来。", "fact_ids": []},
+    {"id": "L7", "segment": "layer3", "text": "营销学里，这叫品牌独特资产。", "fact_ids": ["F4"]},
+    {"id": "L8", "segment": "outro", "text": "最贵的设计，是让人一眼认出你。", "fact_ids": []}
+  ],
+  "disclaimer": "本视频仅为品牌与商业分析，不构成任何消费或投资建议。"
+}

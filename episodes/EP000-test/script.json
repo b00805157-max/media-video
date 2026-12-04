@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "lines": [
+    {"id": "L1", "segment": "hook", "text": "一颗螺丝，|让一只手镯卖了五十多年。", "fact_ids": ["F1", "F5"]},
+    {"id": "L2", "segment": "layer1", "text": "卡地亚 Love 手镯。|1969年，纽约。", "fact_ids": ["F1"]},
+    {"id": "L3", "segment": "layer1", "text": "最初，戴上它|要用一把专门的螺丝刀。", "fact_ids": ["F2"]},
+    {"id": "L4", "segment": "layer2", "text": "设计师想做一个|半永久的爱情信物，|想摘下来，得费点功夫。", "fact_ids": ["F3"]},
+    {"id": "L5", "segment": "drop", "text": "但它真正厉害的是：|那颗螺丝，就是它的logo。", "fact_ids": []},
+    {"id": "L6", "segment": "layer3", "text": "不用看logo，|隔着一张桌子，你就能认出来。", "fact_ids": [], "claim_type": "观点"},
+    {"id": "L7", "segment": "layer3", "text": "营销学里，|这叫品牌独特资产。", "fact_ids": ["F4"]},
+    {"id": "L8", "segment": "takeaway", "text": "认得出，|才卖得出溢价。", "fact_ids": [], "claim_type": "观点"},
+    {"id": "L9", "segment": "outro", "text": "那你的品牌，|你的螺丝是什么？", "fact_ids": []}
+  ],
+  "disclaimer": "本视频仅为品牌与商业分析，不构成任何消费或投资建议。"
+}
