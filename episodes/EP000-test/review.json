@@ -1,0 +1,46 @@
+{
+ "rounds": [
+  {
+   "round": 1,
+   "scores": {
+    "hook": 5,
+    "clarity": 6,
+    "pacing": 5,
+    "insight": 6,
+    "accuracy": 6,
+    "compliance": 8
+   },
+   "veto": true,
+   "veto_reason": "'卡地亚卖了五十多年'主语错误且数字不在事实表",
+   "must_fix_count": 5
+  },
+  {
+   "round": 2,
+   "scores": {
+    "hook": 7,
+    "clarity": 7,
+    "pacing": 6,
+    "insight": 7,
+    "accuracy": 8,
+    "compliance": 8
+   },
+   "veto": false,
+   "average": 7.2,
+   "pass_line": 8,
+   "must_fix": [
+    "L6'不用看logo'与L5矛盾，改为'不用找品牌名'",
+    "L8屏幕'认得出 = 溢价'改为'先认得出，才有溢价'",
+    "开头'LOVE'统一为'Love'",
+    "L4静止5.5秒，拆成两张卡或压缩旁白"
+   ],
+   "nice_to_fix": [
+    "L1因果断言收一收或标为观点",
+    "L8补可核实的价位对比",
+    "L9改为'你的店、你的账号'",
+    "确认drop对齐新L5起点（代码按L5起点自动对齐）",
+    "F5补官网在售来源与查询日期"
+   ],
+   "result": "两轮后仍未达8分，按SOP标红交给人工"
+  }
+ ]
+}
