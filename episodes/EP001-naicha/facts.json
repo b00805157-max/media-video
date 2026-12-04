@@ -1,6 +1,6 @@
 {
  "episode": "EP001-naicha",
- "version": 8,
+ "version": 9,
  "facts": [
   {
    "id": "F1",
@@ -99,7 +99,7 @@
   },
   {
    "id": "F11",
-   "claim": "2026年二季度加盟门店净收入占霸王茶姬总净收入72.5%",
+   "claim": "2026年二季度加盟门店净收入占霸王茶姬总净收入72.5%；2025年四季度为81.9%",
    "sources": [
     "https://finviz.com/news/386551/chagee-announces-second-quarter-2026-unaudited-financial-results"
    ],
@@ -125,9 +125,24 @@
   },
   {
    "id": "D1",
-   "claim": "示意账本：流水100/原料40/房租人工45/利润15；流水75时原料30（按比例）、房租人工45（固定）、利润0",
+   "claim": "示意账本：流水100/原料包材等55（变动）/房租人工30（固定）/利润15；流水75时变动41、固定30、利润4（-73%≈四分之三）；回本月数∝1/利润，约慢3.75倍",
    "status": "illustrative",
-   "note": "演示用假设数字，画面必须标'示意，非该品牌实际成本'"
+   "note": "画面标'示意测算，非该品牌实际成本'"
+  },
+  {
+   "id": "F14",
+   "claim": "2025年GAAP净利润11.863亿元，2024年25.146亿元，下降约53%",
+   "sources": [
+    "https://seekingalpha.com/pr/20456541",
+    "https://finviz.com/news/341098/chagee-announces-fourth-quarter-and-full-year-2025-unaudited-financial-results"
+   ],
+   "status": "verified_filing"
+  },
+  {
+   "id": "F15",
+   "claim": "加盟门店收入主要来自向加盟商销售原料和设备",
+   "status": "unverified",
+   "note": "未核到招股书原文，v9不使用"
   }
  ],
  "removed": [
