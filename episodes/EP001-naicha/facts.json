@@ -1,0 +1,10 @@
+{"episode":"EP001-naicha","facts":[
+ {"id":"F1","claim":"蜜雪集团收入主要来自向加盟商出售门店物料（食材、包材）和设备","source":"https://www.hkexnews.hk/listedco/listconews/sehk/2025/0221/2025022100010_c.pdf","status":"verified","type":"招股书"},
+ {"id":"F2","claim":"2021年食材、包材、设备设施分别约占主营收入70%、17%、6.7%（合计九成以上）","source":"https://news.pedaily.cn/202209/501221.shtml","status":"secondary","note":"媒体转引招股书，发布前核原文"},
+ {"id":"F3","claim":"全国新茶饮门店超40万家；窄门餐眼：近一年闭店近15万家，日均超411家","source":"https://www.36kr.com/p/3443313440840066","status":"secondary","note":"统计时段需在画面标注"},
+ {"id":"F4","claim":"2026年1月1日起霸王茶姬转为GMV分成：扣10%固定折扣、17%品牌综合服务费，73%归门店","source":"https://www.36kr.com/p/3879751514271744","status":"secondary","note":"媒体报道口径"},
+ {"id":"F5","claim":"创始人2024年称2023年平均回本约5.5个月","source":"https://www.36kr.com/p/3879751514271744","status":"founder_claim","note":"口播写'创始人公开说过'"},
+ {"id":"F6","claim":"媒体采访加盟商普遍口径：回本18-24个月，核心商圈超28个月","source":"https://www.36kr.com/p/3879751514271744","status":"interview","note":"口播写'媒体采访加盟商'"},
+ {"id":"F7","claim":"截至2026年6月底加盟店6799→6756，直营店239→883","source":"https://www.huxiu.com/article/4861540.html","status":"secondary","note":"据报道引财报，发布前核财报"},
+ {"id":"F8","claim":"2026年第三季度全球同店GMV同比+1.9%，2024年三季度以来首次转正","source":"https://finance.eastmoney.com/a/202612013943844721.html","status":"verified"}
+]}

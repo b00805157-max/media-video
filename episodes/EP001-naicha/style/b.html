@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Z;src:url(file:///usr/share/fonts/truetype/wqy/wqy-zenhei.ttc)}
+@font-face{font-family:I;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+body{margin:0;width:1080px;height:1920px;background:#FFE14D;font-family:Z;color:#141414;overflow:hidden;position:relative}
+body:before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 45%,rgba(255,255,255,.35) 0 8deg,transparent 8deg 16deg)}
+.panel{position:absolute;background:#fff;border:8px solid #141414;border-radius:18px;box-shadow:12px 12px 0 #141414}
+.title{position:absolute;top:60px;left:50px;background:#141414;color:#FFE14D;font-size:44px;padding:12px 26px;border-radius:12px;transform:rotate(-2deg)}
+.steps{position:absolute;top:66px;right:50px;display:flex;gap:10px}
+.steps div{width:84px;height:84px;border:6px solid #141414;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:30px}
+.steps .on{background:#FF4D4D;color:#fff}
+.boom{position:absolute;font-size:74px;font-weight:bold;color:#fff;-webkit-text-stroke:3px #141414;text-shadow:6px 6px 0 #141414}
+.bub{position:absolute;background:#fff;border:6px solid #141414;border-radius:40px;padding:22px 30px;font-size:46px;line-height:1.3}
+.bar{display:flex;height:130px;border:6px solid #141414;border-radius:16px;overflow:hidden;font-family:I;font-size:48px}
+.bar div{display:flex;align-items:center;justify-content:center;border-right:6px solid #141414}
+.sub{position:absolute;bottom:270px;left:60px;right:60px;text-align:center;font-size:54px;background:#141414;color:#fff;padding:18px;border-radius:14px}
+.src{position:absolute;bottom:70px;left:60px;right:60px;font-size:24px;color:#5a4a00;text-align:center}
+</style></head><body>
+<div class="title">老板，先别！EP001</div>
+<div class="steps"><div>龙</div><div>敌</div><div class="on">钱</div><div>时</div></div>
+<div class="panel" style="left:50px;right:50px;top:200px;height:720px;overflow:hidden">
+ <div style="position:absolute;left:10px;bottom:-10px;width:420px;height:560px" id="b"></div>
+ <div class="boom" style="left:420px;top:40px;transform:rotate(6deg)">五十万！！</div>
+ <div class="bub" style="left:400px;top:200px;width:480px">小祺！我要加盟<br>霸王茶姬！</div>
+ <div style="position:absolute;left:470px;top:430px;font-size:36px;color:#888">（钱都准备好了）</div>
+</div>
+<div class="panel" style="left:50px;right:50px;top:980px;height:560px;padding:36px;box-sizing:border-box">
+ <div style="font-size:40px;margin-bottom:24px">每卖 <b style="color:#FF4D4D;font-family:I;font-size:56px">100</b> 块，你拿几块？</div>
+ <div class="bar"><div style="width:10%;background:#ddd">10</div><div style="width:17%;background:#aaa">17</div><div style="width:73%;background:#4DD4FF;border:none">73</div></div>
+ <div style="position:absolute;right:30px;bottom:-20px;width:260px;height:360px" id="g"></div>
+ <div class="bub" style="left:36px;top:300px;font-size:40px;width:500px">房租、人工，<br>都从这里出哦</div>
+</div>
+<div class="sub">剩下 73 块归门店</div>
+<div class="src">来源：36氪 2026 · 媒体报道口径　|　公开信息整理，不构成投资或加盟建议　|　AI 生成</div>
+<script src="chars.js"></script><script>
+document.getElementById('b').innerHTML=boss({shadow:'rgba(0,0,0,.15)',shirt:'#FF4D4D',line:'#141414',sw:7,skin:'#FFD7B0',hair:'#141414',mouth:'#C0262D',sweat:'#4DD4FF',phone:'#141414'});
+document.getElementById('g').innerHTML=girl({shadow:'rgba(0,0,0,.15)',blazer:'#4D6BFF',inner:'#fff',line:'#141414',sw:7,skin:'#FFE2C8',hair:'#2a1a12',book:'#FFE14D',accent:'#FF4D4D'});
+</script></body></html>
