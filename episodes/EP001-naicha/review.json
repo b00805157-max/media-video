@@ -1,0 +1,5 @@
+{"rounds":[
+ {"round":1,"version":"v2","average":6.0,"veto":true,"veto_reason":"F5年份与事实表不符；F3可能过时","scores":{"hook":5,"clarity":6,"pacing":6,"insight":7,"accuracy":5,"compliance":7,"persona":5,"shareability":7}},
+ {"round":2,"version":"v3","average":7.25,"veto":true,"veto_reason":"时机段'同一年'与F7统计区间不符","scores":{"hook":8,"clarity":7,"pacing":7,"insight":7,"accuracy":7,"compliance":7,"persona":7,"shareability":8},
+  "must_fix_applied_in_v4":["时间按先后排、去掉暗示因果","讲清'老办法'并点出'换的是收钱方式'","结论第二条改为按合同分成","正面接住老周第二次顶嘴","补F11把龙头段接回霸王茶姬","同店补2.1%"]}
+],"status":"两轮未达8分，按SOP标红交人工；v4已按第二轮必须改项修订，未再评审","publish_gates_open":["F3","F7","F2"]}

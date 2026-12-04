@@ -1,6 +1,6 @@
 {
  "episode": "EP001-naicha",
- "version": 3,
+ "version": 4,
  "facts": [
   {
    "id": "F1",
@@ -95,10 +95,35 @@
     "https://www.36kr.com/p/3443313440840066"
    ],
    "status": "secondary"
+  },
+  {
+   "id": "F11",
+   "claim": "2026年二季度加盟门店净收入占霸王茶姬总净收入72.5%",
+   "sources": [
+    "https://finviz.com/news/386551/chagee-announces-second-quarter-2026-unaudited-financial-results"
+   ],
+   "status": "verified_filing"
   }
  ],
  "removed": [
   "2021年食材/包材/设备占比（被2024年报数据替代）",
   "'利润腰斩'（不准确）"
+ ],
+ "publish_gates": [
+  {
+   "fact": "F3",
+   "todo": "打开21世纪经济报道/DoNews原文，确认'8月叫停、调回约3%扣点'并截图存档；找不到原文则删除该句",
+   "status": "open"
+  },
+  {
+   "fact": "F7",
+   "todo": "核财报原表：国内直营164→624为推算值",
+   "status": "open"
+  },
+  {
+   "fact": "F2",
+   "todo": "补窄门餐眼统计截止时段并在画面标注",
+   "status": "open"
+  }
  ]
 }
