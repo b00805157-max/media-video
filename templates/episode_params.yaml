@@ -1,0 +1,23 @@
+# 每期参数卡：发布前填，复盘时和 data/metrics.csv 对照
+episode: EP000
+title: ""
+funnel_layer: 引流 | 信任 | 转化
+topic_type: 品牌拆解 | 真实诊断 | 行业机会 | 方法 | 客户回访
+viewer_motive: 避坑 | 看机会 | 学方法
+mechanism: ""            # 本期讲透的"为什么"，如 经营杠杆
+hook:
+  archetype: 赌注 | 反常识 | 大数字 | 调查员 | 算账 | 点名
+  first_frame: ""
+  line: ""
+  text: ""
+structure: [钩子, 悬念, 升级1, 笑点, 升级2, 兑现, 反驳, 奖励, 转发, 回环]
+length_s: 0
+characters: 虚构对谈 | 真人声音 | 真人出镜 | 观众投稿
+visual_mix: {data_anim: 0, ai_shots: 0, real_footage: 0, characters: 0}
+voice: ""
+music: ""
+share_target: ""          # 点名转给谁
+lead_magnet: ""           # 本期钩子产品，如 交钱前三问诊断表
+cta: ""
+publish: {date: "", time: "", tags: []}
+review_scores: {}         # 多评审打分
