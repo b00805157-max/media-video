@@ -1,0 +1,11 @@
+[
+  {"line_id": "L1", "type": "card", "kicker": "卡地亚 LOVE 手镯", "big": "一颗螺丝", "icon": "bracelet"},
+  {"line_id": "L2", "type": "card", "kicker": "NEW YORK", "big": "1969", "small": "设计师 阿尔多·奇普罗"},
+  {"line_id": "L3", "type": "card", "kicker": "THE RITUAL", "big": "螺丝刀", "icon": "screwdriver"},
+  {"line_id": "L4", "type": "card", "kicker": "THE IDEA", "big": "半永久的\n爱情信物", "icon": "bracelet"},
+  {"line_id": "L5", "type": "card", "kicker": "THE DROP", "big": "螺丝 = LOGO", "icon": "screw", "accent": true},
+  {"line_id": "L6", "type": "card", "kicker": "SPOT IT", "big": "一眼认出", "icon": "screw_row"},
+  {"line_id": "L7", "type": "card", "kicker": "BRAND THEORY", "big": "品牌\n独特资产", "small": "埃伦伯格-巴斯研究所"},
+  {"line_id": "L8", "type": "card", "kicker": "THE MONEY", "big": "认得出\n= 溢价", "accent": true},
+  {"line_id": "L9", "type": "card", "kicker": "YOUR TURN", "big": "你的螺丝\n是什么？", "icon": "screw"}
+]

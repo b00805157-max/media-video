@@ -1,11 +1,108 @@
 [
-  {"line_id": "L1", "type": "card", "kicker": "卡地亚 LOVE 手镯", "big": "一颗螺丝", "icon": "bracelet"},
-  {"line_id": "L2", "type": "card", "kicker": "NEW YORK", "big": "1969", "small": "设计师 阿尔多·奇普罗"},
-  {"line_id": "L3", "type": "card", "kicker": "THE RITUAL", "big": "螺丝刀", "icon": "screwdriver"},
-  {"line_id": "L4", "type": "card", "kicker": "THE IDEA", "big": "半永久的\n爱情信物", "icon": "bracelet"},
-  {"line_id": "L5", "type": "card", "kicker": "THE DROP", "big": "螺丝 = LOGO", "icon": "screw", "accent": true},
-  {"line_id": "L6", "type": "card", "kicker": "SPOT IT", "big": "一眼认出", "icon": "screw_row"},
-  {"line_id": "L7", "type": "card", "kicker": "BRAND THEORY", "big": "品牌\n独特资产", "small": "埃伦伯格-巴斯研究所"},
-  {"line_id": "L8", "type": "card", "kicker": "THE MONEY", "big": "认得出\n= 溢价", "accent": true},
-  {"line_id": "L9", "type": "card", "kicker": "YOUR TURN", "big": "你的螺丝\n是什么？", "icon": "screw"}
+ {
+  "line_id": "L1",
+  "type": "card",
+  "kicker": "同一家公司",
+  "big": "5% vs 32%",
+  "small": "手表 vs 珠宝 · 营业利润率",
+  "accent": true
+ },
+ {
+  "line_id": "L2",
+  "type": "card",
+  "kicker": "RICHEMONT · FY2025",
+  "big": "×6",
+  "small": "历峰集团（卡地亚母公司）"
+ },
+ {
+  "line_id": "L3",
+  "type": "card",
+  "kicker": "卡地亚 Love 手镯",
+  "big": "一个'缺陷'",
+  "icon": "bracelet"
+ },
+ {
+  "line_id": "L4",
+  "type": "card",
+  "kicker": "THE FLAW",
+  "big": "自己\n戴不上",
+  "accent": true
+ },
+ {
+  "line_id": "L5",
+  "type": "card",
+  "kicker": "NEW YORK · 1969",
+  "big": "另一个人\n帮你拧上",
+  "icon": "screwdriver"
+ },
+ {
+  "line_id": "L6",
+  "type": "card",
+  "kicker": "THE DROP",
+  "big": "三件事",
+  "icon": "screw_row",
+  "accent": true
+ },
+ {
+  "line_id": "L7",
+  "type": "card",
+  "kicker": "01 · WHO PAYS",
+  "big": "我买 → 有人送"
+ },
+ {
+  "line_id": "L8",
+  "type": "card",
+  "kicker": "01 · WHO PAYS",
+  "big": "送礼\n不砍价",
+  "accent": true
+ },
+ {
+  "line_id": "L9",
+  "type": "card",
+  "kicker": "02 · EXPOSURE",
+  "big": "天天戴着",
+  "icon": "bracelet"
+ },
+ {
+  "line_id": "L10",
+  "type": "card",
+  "kicker": "02 · EXPOSURE",
+  "big": "随身\n广告位",
+  "accent": true
+ },
+ {
+  "line_id": "L11",
+  "type": "card",
+  "kicker": "03 · FLOOR",
+  "big": "18K",
+  "small": "二手有人接"
+ },
+ {
+  "line_id": "L12",
+  "type": "card",
+  "kicker": "03 · FLOOR",
+  "big": "$250 → $7000+",
+  "small": "约数 · 1969年 vs 现在（美国零售）",
+  "accent": true
+ },
+ {
+  "line_id": "L13",
+  "type": "card",
+  "kicker": "THE POINT",
+  "big": "卖的是\n仪式",
+  "icon": "screw"
+ },
+ {
+  "line_id": "L14",
+  "type": "card",
+  "kicker": "YOUR TURN",
+  "big": "谁买单？\n多久被看见？\n有台阶吗？"
+ },
+ {
+  "line_id": "L15",
+  "type": "card",
+  "kicker": "COMMENT",
+  "big": "最会设计\n'缺陷'的产品？",
+  "icon": "screw"
+ }
 ]

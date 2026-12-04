@@ -1,61 +1,58 @@
-[
- {
-  "id": "F1",
-  "claim": "Love 手镯由设计师阿尔多·奇普罗于 1969 年在纽约设计",
-  "value": "1969",
-  "source_url": "https://en.wikipedia.org/wiki/Love_bracelet_(Cartier)",
-  "source_2": "https://www.sothebys.com/en/articles/the-story-behind-cartiers-iconic-love-bracelet",
-  "source_type": "百科 + 拍卖行文章（两家交叉）",
-  "status": "confirmed"
- },
- {
-  "id": "F2",
-  "claim": "最初的 Love 手镯配一把螺丝刀，用来戴上和摘下",
-  "source_url": "https://en.wikipedia.org/wiki/Love_bracelet_(Cartier)",
-  "source_type": "百科 + 多家媒体",
-  "status": "confirmed",
-  "note": "最初版本配螺丝刀；新款锁扣已改进。旁白用'最初'，与此一致"
- },
- {
-  "id": "F3",
-  "claim": "奇普罗希望做一个看起来'半永久'、摘下需要一点技巧的爱情信物",
-  "source_url": "https://www.sothebys.com/en/articles/the-story-behind-cartiers-iconic-love-bracelet",
-  "source_type": "拍卖行文章引用设计师原话",
-  "status": "rewritten",
-  "note": "转述，不加引号"
- },
- {
-  "id": "F4",
-  "claim": "'品牌独特资产'：让人一眼认出品牌的颜色、形状、图案等线索。该概念主要由埃伦伯格-巴斯研究所的珍妮·罗曼纽克系统提出（《Building Distinctive Brand Assets》，2018），拜伦·夏普《品牌如何成长》也有论述",
-  "source_url": "https://www.ipsos.com/en/getting-brand-assets-right",
-  "source_type": "研究机构二手总结",
-  "status": "confirmed",
-  "source_2": "Jenni Romaniuk, Building Distinctive Brand Assets, Oxford University Press, 2018（书籍）"
- },
- {
-  "id": "X1",
-  "claim": "2006 年成为卡地亚史上最成功的系列",
-  "status": "removed",
-  "note": "来源单一，删除"
- },
- {
-  "id": "X2",
-  "claim": "曾先提交给蒂芙尼被拒",
-  "status": "removed",
-  "note": "各来源说法不一，删除"
- },
- {
-  "id": "F5",
-  "claim": "Love 手镯 1969 年推出，至今仍在卡地亚产品线中销售（截至 2026 年为 57 年，旁白用'五十多年'）",
-  "value": "1969–2026",
-  "source_url": "https://en.wikipedia.org/wiki/Love_bracelet_(Cartier)",
-  "source_type": "百科 + 品牌在售现状",
-  "status": "confirmed"
- },
- {
-  "id": "X3",
-  "claim": "不用印一个字",
-  "status": "removed",
-  "note": "实物刻有 Cartier 字样，改为'不用看 logo'（观点）"
- }
-]
+{
+ "episode": "EP000-test",
+ "version": 3,
+ "facts": [
+  {
+   "id": "F1",
+   "claim": "Love 手镯由 Aldo Cipullo 于1969年在纽约设计",
+   "sources": [
+    "https://www.sothebys.com/en/articles/the-story-behind-cartiers-iconic-love-bracelet",
+    "https://www.phillips.com/article/71082497/aldo-cipullo-the-man-behind-the-cartier-love-bracelet-jewels-new-york"
+   ],
+   "status": "verified",
+   "note": "部分来源称1970年上市；口播只说1969年设计"
+  },
+  {
+   "id": "F2",
+   "claim": "手镯用螺丝闭合，最初附一把专用螺丝刀，设计意图是由伴侣帮忙戴上",
+   "sources": [
+    "https://www.sothebys.com/en/articles/the-cartier-love-bracelet-everything-you-need-to-know",
+    "https://1stdibs.com/blogs/the-study/cartier-love-bracelet/"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "F3",
+   "claim": "历峰集团2025财年(截至2025-03-31)珠宝板块营业利润率31.9%，专业制表板块5.3%",
+   "sources": [
+    "https://www.richemont.com/news-media/press-releases-news/richemont-posts-robust-performance-for-the-year-ended-31-march-2025/"
+   ],
+   "status": "verified",
+   "note": "珠宝板块含卡地亚、梵克雅宝、布契拉提、Vhernier，不是卡地亚单独数字；口播须说'珠宝板块'"
+  },
+  {
+   "id": "F4",
+   "claim": "1969年售价约250美元，现美国零售价约7000美元量级（经典黄金款）",
+   "sources": [
+    "https://mygemma.com/en-au/blogs/news/does-cartier-jewelry-hold-its-value",
+    "https://forum.purseblog.com/threads/cartier-love-price-history.1042251"
+   ],
+   "status": "approximate",
+   "note": "来源为零售/论坛，口播用'两百多美元''七千多美元'，屏幕标'约'"
+  },
+  {
+   "id": "F5",
+   "claim": "Love 手镯为18K金，二手市场流通活跃",
+   "sources": [
+    "https://realstyle.therealreal.com/?p=3415385",
+    "https://theluxurycloset.com/blog/2026/06/05/cartier-jewelry-resale-value/"
+   ],
+   "status": "verified",
+   "note": "不引用保值率具体百分比（来源均为二手商家，有利益相关）"
+  }
+ ],
+ "removed": [
+  "名人夫妇被'锁上'手镯的说法：无来源",
+  "保值率85-95%：来源有利益相关，不用"
+ ]
+}

@@ -1,6 +1,7 @@
 """Render one episode from script.json + shotlist.json.
 
-Usage: python3 render.py <episode_dir> [--voice zh-CN-XiaoxiaoNeural]
+Usage: python3 render.py <episode_dir> [--voice zh_female_vv_uranus_bigtts | zh-CN-XiaoxiaoNeural]
+Voices ending in _bigtts use Volcengine Doubao TTS 2.0; others use edge-tts.
 Outputs into <episode_dir>/build and <episode_dir>/final.
 Test-phase pipeline: card visuals, free TTS (to be replaced by the host's cloned voice),
 synthesized beat (to be replaced by the Suno library).
@@ -41,7 +42,30 @@ async def _tts(text, out, voice, rate):
                 f.write(ch["data"])
 
 
+def tts_doubao(text, out, speaker, speed=10):
+    """Volcengine Doubao TTS 2.0. The API key is injected by the session proxy."""
+    import base64, urllib.request
+    body = json.dumps({"user": {"uid": "pipeline"}, "req_params": {
+        "text": text, "speaker": speaker,
+        "audio_params": {"format": "mp3", "sample_rate": 24000, "speech_rate": speed}}}).encode()
+    req = urllib.request.Request("https://openspeech.bytedance.com/api/v3/tts/unidirectional", body, {
+        "Content-Type": "application/json", "X-Api-Resource-Id": "seed-tts-2.0",
+        "X-Api-Key": "proxy-injected"})
+    buf = b""
+    with urllib.request.urlopen(req, timeout=60) as r:
+        for line in r.read().decode().splitlines():
+            if line.strip():
+                j = json.loads(line)
+                if j.get("data"):
+                    buf += base64.b64decode(j["data"])
+                elif j.get("code") not in (0, 20000000):
+                    raise RuntimeError(f"doubao tts: {j}")
+    open(out, "wb").write(buf)
+
+
 def tts(text, out, voice, rate="+6%"):
+    if voice.endswith("_bigtts"):
+        return tts_doubao(text, out, voice)
     asyncio.run(_tts(text, out, voice, rate))
 
 
@@ -96,8 +120,13 @@ def card(spec, path, progress):
             draw_screw(d, x, iy, 70, GOLD if i == 1 else DIM, 9)
     # big text
     big = spec.get("big", "")
-    is_num = big.replace("\n", "").isdigit()
-    size = 230 if is_num else (120 if max(len(s) for s in big.split("\n")) <= 6 else 100)
+    flat = big.replace("\n", "")
+    is_num = not any("\u4e00" <= ch <= "\u9fff" for ch in flat)
+    longest = max(len(s) for s in big.split("\n"))
+    if is_num:
+        size = 230 if longest <= 5 else (150 if longest <= 9 else 112)
+    else:
+        size = 120 if longest <= 6 else (100 if longest <= 8 else 86)
     bf = font(EN if is_num else ZH, size)
     top = 820 if icon else 640
     d.multiline_text((W / 2, top), big, font=bf, fill=GOLD if accent or is_num else TEXT,
@@ -222,7 +251,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("ep")
-    ap.add_argument("--voice", default="zh-CN-XiaoxiaoNeural")
+    ap.add_argument("--voice", default="zh_female_vv_uranus_bigtts")
     a = ap.parse_args()
     ep = os.path.abspath(a.ep)
     build, final = os.path.join(ep, "build"), os.path.join(ep, "final")
