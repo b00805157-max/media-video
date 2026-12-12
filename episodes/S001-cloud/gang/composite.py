@@ -5,7 +5,7 @@ r={int(k):v for k,v in json.load(open('track_raw.json')).items()}
 spr=Image.open('claude_sprite.png')
 def runs(a,b):
     ks=[k for k in range(a,b+1) if k in r]; return ks
-segs=[(7,33,1,0),(34,49,0,1),(156,205,0,1)]
+segs=[(7,33,1,0),(34,49,0,1),(156,221,0,0)]
 import os; os.makedirs('frames_out',exist_ok=True)
 pos={}
 for a,b,fi,fo in segs:
