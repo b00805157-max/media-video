@@ -3,3 +3,6 @@ episodes/*/build/*
 !episodes/*/build/timing.json
 !episodes/*/build/qc/
 __pycache__/
+episodes/S001-cloud/gang/frames/
+episodes/S001-cloud/gang/frames_out/
+episodes/S001-cloud/gang/out/
